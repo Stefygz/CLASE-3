@@ -1,0 +1,30 @@
+:root {
+    --colorprimario:white;
+    --colorsecundario:black;
+}
+
+body {
+    font-family: montserrat;
+    height: 100vh;
+    background: #EEAECA;
+    background: radial-gradient(circle, rgba(238, 174, 202, 1) 30%, rgba(148, 187, 233, 1) 100%);
+}  
+
+h1, h2, h3, h4, h5, h6 {
+    font-family:  sans-serif;
+    color: var( --colorsecundario) hsl(240, 23%, 79%); 
+    text-align: center ;
+    text-transform: uppercase;
+    text-decoration:underline wavy 3px rgb(218, 71, 149) ;
+}
+
+p  {
+    font-size: 10px;
+    font-style: italic;
+    font-weight: 400;
+    text-transform: capitalize;
+    text-align: justify;
+    text-indent: 30px;
+    letter-spacing: 2px;
+    line-height: 2.5;
+}
